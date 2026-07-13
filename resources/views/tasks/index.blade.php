@@ -135,6 +135,10 @@
                 @endif
             </div>
         </div>
+        <div style="margin: 0; font-size: 12px; color: #999; flex-shrink: 0;">
+            <br><br>
+				Powered by <a href="https://www.hasmandesign.com" target="_blank" style="color: #666; text-decoration: none;">Hasman Design LLC</a>
+        </div>
     </div>
 
     <script src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.2/Sortable.min.js"></script>
